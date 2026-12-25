@@ -541,14 +541,15 @@ export const siteConfig: SiteConfig = {
 
   location: {
     eyebrow: 'موقعنا في الرياض',
-    title: 'تفضل بزيارتنا في حي العليا — طريق التحلية',
-    addressLine1: 'طريق الأمير محمد بن عبدالعزيز (التحلية)، حي العليا',
-    addressLine2: 'الرياض 12241، المملكة العربية السعودية',
-    neighborhood: 'حي العليا · الرياض',
-    landmark: 'بجوار مركز التحلية التجاري، مدخل مخصص للعائلات والأفراد',
+    title: 'تفضل بزيارتنا في السليمانية — شارع الأمير ممدوح بن عبدالعزيز',
+    addressLine1: 'شارع الأمير ممدوح بن عبدالعزيز، السليمانية',
+    addressLine2: 'الرياض 12242، المملكة العربية السعودية',
+    neighborhood: 'السليمانية · الرياض',
+    landmark: 'السليمانية، بالقرب من شارع التحلية ومدخل مخصص للعائلات والأفراد',
     parkingNote: 'مواقف سيارات مجانية أمام المطعم + خدمة صف السيارات مساءً',
-    mapQueryUrl: 'https://maps.google.com/?q=Al+Olaya+Tahlia+Street+Riyadh+Saudi+Arabia',
-    coordinatesLabel: '24.6967° N · 46.6852° E',
+    mapQueryUrl:
+      'https://maps.google.com/?q=Prince+Mamdouh+Bin+Abdulaziz+St+Al+Sulaimaniyah+Riyadh',
+    coordinatesLabel: '24.7003° N · 46.6968° E',
     openLabel: 'مفتوح الآن',
     closedLabel: 'مغلق الآن',
     serviceRadius: 'توصيل مبرد وساخن لجميع أحياء شمال ووسط الرياض',

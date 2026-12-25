@@ -133,7 +133,7 @@ export function LocationSection() {
                   fontWeight="700"
                   fontFamily="Tajawal, sans-serif"
                 >
-                  حديقة العليا
+                  حديقة السليمانية
                 </text>
                 <text
                   x="650"
@@ -144,18 +144,18 @@ export function LocationSection() {
                   fontWeight="700"
                   fontFamily="Tajawal, sans-serif"
                 >
-                  ساحة التحلية
+                  السليمانية
                 </text>
                 <text
-                  x="120"
+                  x="130"
                   y="144"
                   textAnchor="middle"
                   fill="#5A6C80"
-                  fontSize="12"
+                  fontSize="11"
                   fontWeight="600"
                   fontFamily="Tajawal, sans-serif"
                 >
-                  طريق التحلية
+                  شارع الأمير ممدوح بن عبدالعزيز
                 </text>
                 <text
                   x="630"
@@ -166,7 +166,7 @@ export function LocationSection() {
                   fontWeight="600"
                   fontFamily="Tajawal, sans-serif"
                 >
-                  طريق الملك فهد
+                  طريق التحلية
                 </text>
               </svg>
 
